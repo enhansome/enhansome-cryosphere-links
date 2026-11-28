@@ -124,7 +124,7 @@
                         "open_issues": 98,
                         "owner": "ElmerCSC",
                         "repo": "elmerfem",
-                        "stars": 1790,
+                        "stars": 1792,
                         "topics": [
                           "acoustics",
                           "electromagnetics",
@@ -249,7 +249,7 @@
                         "id": 37473492,
                         "language": "MATLAB",
                         "license": null,
-                        "last_commit": "2026-11-25T09:07:12Z",
+                        "last_commit": "2026-11-28T11:11:49Z",
                         "open_issues": 0,
                         "owner": "GHilmarG",
                         "repo": "UaSource",
@@ -1292,8 +1292,8 @@
                 "id": 16698815,
                 "language": "Fortran",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-03T13:31:25Z",
-                "open_issues": 17,
+                "last_commit": "2026-11-28T18:55:20Z",
+                "open_issues": 16,
                 "owner": "NOAA-GFDL",
                 "repo": "SIS2",
                 "stars": 17,
@@ -1479,7 +1479,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:37:24.970Z",
+    "last_updated": "2026-11-28T22:11:14.615Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a link list with awesome data, models, and tools around the cryosphere.",
